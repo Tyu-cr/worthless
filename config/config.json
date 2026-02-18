@@ -1,0 +1,11 @@
+{
+  "application": "Devops worthless",
+  "version": "1.0.0",
+  "maintainer": "Ruslan Bakirov",
+  "features": [
+    "Environment Variables",
+    "Secrets",
+    "Health Check",
+    "ConfigMap Ready"
+  ]
+}
